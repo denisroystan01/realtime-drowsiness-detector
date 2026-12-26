@@ -1,0 +1,6 @@
+numpy
+opencv-python
+pycocotools
+tensorflow>=2.0.0
+tf_slim
+playsound3
